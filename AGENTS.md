@@ -38,6 +38,9 @@ env -u GOTOOLCHAIN GOEXPERIMENT=jsonv2 go run -tags dev ./cmd/dynamic-markdown-s
 env -u GOTOOLCHAIN GOEXPERIMENT=jsonv2 go run ./cmd/dynamic-markdown-site -storage-url s3://my-bucket/docs
 ```
 
+- Plain `buildflow` is the canonical gate (`--dry-run --verbose` first); never overlap two
+  full BuildFlow runs (SQLITE_BUSY on every checkpoint).
+
 ### Nix
 
 > **Note:** `--impure` and `NIXPKGS_ALLOW_UNFREE=1` are needed because the project uses a proprietary license.
