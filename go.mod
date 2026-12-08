@@ -4,14 +4,14 @@ go 1.27
 
 require (
 	charm.land/log/v2 v2.0.1
-	github.com/a-h/templ v0.3.1100
+	github.com/a-h/templ v0.3.1118
 	github.com/alecthomas/chroma/v2 v2.27.0
 	github.com/cockroachdb/errors v1.14.0
-	github.com/larsartmann/go-filewatcher/v2 v2.4.3
-	github.com/larsartmann/go-health v0.10.0
-	github.com/larsartmann/go-health-dashboard v0.13.2
-	github.com/larsartmann/httputil v1.8.0
-	github.com/larsartmann/httputil/endpoints v0.1.0
+	github.com/larsartmann/go-filewatcher/v2 v2.5.0
+	github.com/larsartmann/go-health v0.11.0
+	github.com/larsartmann/go-health-dashboard v0.15.0
+	github.com/larsartmann/httputil v1.9.1
+	github.com/larsartmann/httputil/endpoints v0.2.0
 	github.com/maypok86/otter/v2 v2.4.0
 	github.com/samber/do/v2 v2.1.0
 	github.com/samber/lo v1.53.0
@@ -40,8 +40,8 @@ require (
 	github.com/LarsArtmann/gogenfilter/v3 v3.7.0 // indirect
 	github.com/Oudwins/tailwind-merge-go v0.2.3 // indirect
 	github.com/PuerkitoBio/goquery v1.13.0 // indirect
-	github.com/a-h/parse v0.0.0-20261027111828-db2689052003 // indirect
-	github.com/andybalholm/brotli v1.2.8 // indirect
+	github.com/a-h/parse v0.0.42 // indirect
+	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/andybalholm/cascadia v1.3.5 // indirect
 	github.com/aws/aws-sdk-go-v2 v1.47.7 // indirect
 	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.26 // indirect
@@ -106,17 +106,17 @@ require (
 	github.com/kr/pretty v0.3.1 // indirect
 	github.com/kr/text v0.2.0 // indirect
 	github.com/larsartmann/go-branded-id v0.7.1 // indirect
-	github.com/larsartmann/go-datastar v0.6.3 // indirect
-	github.com/larsartmann/go-datastar/static v0.6.1 // indirect
+	github.com/larsartmann/go-datastar v0.7.0 // indirect
+	github.com/larsartmann/go-datastar/static v0.8.0 // indirect
 	github.com/larsartmann/go-error-family v0.12.0 // indirect
-	github.com/larsartmann/go-etag/entitytag v0.6.1 // indirect
-	github.com/larsartmann/go-etag/server v0.6.1 // indirect
+	github.com/larsartmann/go-etag/entitytag v0.6.2 // indirect
+	github.com/larsartmann/go-etag/server v0.6.2 // indirect
 	github.com/larsartmann/go-sse v0.7.0 // indirect
-	github.com/larsartmann/templ-components v1.27.0 // indirect
-	github.com/larsartmann/templ-components/datastar v1.27.0 // indirect
-	github.com/larsartmann/templ-components/htmx v1.27.0 // indirect
-	github.com/larsartmann/templ-components/icons v1.27.0 // indirect
-	github.com/larsartmann/templ-components/utils v1.27.0 // indirect
+	github.com/larsartmann/templ-components v1.28.0 // indirect
+	github.com/larsartmann/templ-components/datastar v1.28.0 // indirect
+	github.com/larsartmann/templ-components/htmx v1.28.0 // indirect
+	github.com/larsartmann/templ-components/icons v1.28.0 // indirect
+	github.com/larsartmann/templ-components/utils v1.28.0 // indirect
 	github.com/lucasb-eyer/go-colorful v1.4.1 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
@@ -148,11 +148,11 @@ require (
 	golang.org/x/crypto v0.58.0 // indirect
 	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e // indirect
 	golang.org/x/image v0.47.0 // indirect
-	golang.org/x/mod v0.42.0 // indirect
+	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
-	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 	golang.org/x/tools v0.52.0 // indirect
 	golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da // indirect
