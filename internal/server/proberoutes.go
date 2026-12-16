@@ -42,7 +42,13 @@ func WithHealthProbes(next http.Handler, probe *health.Probe) http.Handler {
 	// The declarations below ARE the probe mux's route table: each one mounts
 	// its handler AND records it for the GET /endpoints listing, exactly like
 	// the site routes in Server.Handler.
-	mount(routes, mux, "GET /health", probe.ReadinessHandler(), "Readiness alias of /readyz for Docker HEALTHCHECK (JSON)")
+	mount(
+		routes,
+		mux,
+		"GET /health",
+		probe.ReadinessHandler(),
+		"Readiness alias of /readyz for Docker HEALTHCHECK (JSON)",
+	)
 
 	probeRoutes := health.DefaultRoutes()
 	probe.RegisterRoutes(mux, probeRoutes)

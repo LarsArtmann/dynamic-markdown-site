@@ -14,6 +14,7 @@ import (
 // a second, partial one.
 type registeredHandler struct {
 	http.Handler
+
 	routes *endpoints.Registry
 }
 

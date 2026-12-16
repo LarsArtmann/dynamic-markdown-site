@@ -71,9 +71,21 @@ func (s *Server) Handler() http.Handler {
 	mount(routes, mux, "GET /robots.txt", s.handleRobotsTxt, "robots.txt: all crawlers allowed, sitemap URL")
 	mount(routes, mux, "GET /sitemap.xml", s.handleSitemapXML, "XML sitemap of every page and directory")
 	mount(routes, mux, "GET /refresh", s.handleRefresh, "Reload content and clear the HTML cache (JSON; 10/min per IP)")
-	mount(routes, mux, "POST /refresh", s.handleRefresh, "Reload content and clear the HTML cache (JSON; 10/min per IP)")
+	mount(
+		routes,
+		mux,
+		"POST /refresh",
+		s.handleRefresh,
+		"Reload content and clear the HTML cache (JSON; 10/min per IP)",
+	)
 	mount(routes, mux, "GET /search", s.handleSearch, "Full-text search page (?q=, page, pageSize; 30/min per IP)")
-	mount(routes, mux, "GET /cache/stats", s.handleCacheStats, "HTML cache size, hit, miss, and eviction counters (JSON)")
+	mount(
+		routes,
+		mux,
+		"GET /cache/stats",
+		s.handleCacheStats,
+		"HTML cache size, hit, miss, and eviction counters (JSON)",
+	)
 	mount(routes, mux, "GET /metrics", s.handleMetrics, "Prometheus text exposition: cache, uptime, and health gauges")
 	mount(routes, mux, "GET /{$}", s.handleRoot, "Root directory listing (the site's front page)")
 	s.registerLiveReloadRoute(mux, routes)
