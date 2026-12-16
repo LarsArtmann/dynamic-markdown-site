@@ -13,6 +13,7 @@ import (
 
 	"github.com/larsartmann/dynamic-markdown-site/internal/content"
 	"github.com/larsartmann/httputil/endpoints"
+	"github.com/samber/lo"
 )
 
 // siteRouteTable is the site mux's complete route table in listing form
@@ -95,9 +96,7 @@ func decodeListing(t *testing.T, body string) []endpoints.Route {
 // listedPatterns returns the patterns of routes, sorted.
 func listedPatterns(routes []endpoints.Route) []string {
 	patterns := make([]string, 0, len(routes))
-	for _, route := range routes {
-		patterns = append(patterns, route.Pattern)
-	}
+	patterns = lo.Map(routes, func(route endpoints.Route, _ int) string { return route.Pattern })
 
 	slices.Sort(patterns)
 
